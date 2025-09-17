@@ -1,0 +1,6 @@
+Flask
+numpy
+scikit-learn
+tensorflow
+xgboost
+pickle-mixin
